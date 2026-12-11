@@ -10,8 +10,8 @@ To write a program to find the 1-norm, 2-norm and infinity norm of the matrix an
 	3. Print the norm of the matrix in two decimal places.
 ## Program:
 ```Python
-# Register No:
-# Developed By:
+# Register No:212224110026
+# Developed By:L Jessica Effrosini
 # 1-Norm of a Matrix
 ```import os
 os.environ["OPENBLAS_NUM_THREADS"]="1"
